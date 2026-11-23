@@ -1,0 +1,15 @@
+[submodule "datetime"]
+	path = repos/datetime
+	url = git@github.com:reasonable-stack/datetime.git
+	branch = main
+    update = rebase
+[submodule "orm"]
+	path = repos/orm
+	url = git@github.com:reasonable-stack/orm.git
+	branch = main
+    update = rebase
+[submodule "result"]
+	path = repos/result
+	url = git@github.com:reasonable-stack/result.git
+	branch = main
+    update = rebase

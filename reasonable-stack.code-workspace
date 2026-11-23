@@ -1,5 +1,8 @@
 {
   "folders": [
+    { "path": "repos/datetime", "name": "datetime" },
+    { "path": "repos/orm", "name": "orm" },
+    { "path": "repos/types", "name": "types" },
     { "path": ".", "name": "monorepo" },
   ],
   "extensions": {
