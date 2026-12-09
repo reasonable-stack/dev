@@ -3,13 +3,18 @@
 	url = git@github.com:reasonable-stack/datetime.git
 	branch = main
     update = rebase
+[submodule "logger"]
+	path = repos/logger
+	url = git@github.com:reasonable-stack/logger.git
+	branch = main
+    update = rebase
 [submodule "orm"]
 	path = repos/orm
 	url = git@github.com:reasonable-stack/orm.git
 	branch = main
     update = rebase
-[submodule "result"]
-	path = repos/result
-	url = git@github.com:reasonable-stack/result.git
+[submodule "types"]
+	path = repos/types
+	url = git@github.com:reasonable-stack/types.git
 	branch = main
     update = rebase
